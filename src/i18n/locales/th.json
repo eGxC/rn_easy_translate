@@ -1,0 +1,34 @@
+{
+  "appName": "EasyTranslate AI",
+  "common": {
+    "translate": "แปล",
+    "cancel": "ยกเลิก",
+    "save": "บันทึก",
+    "delete": "ลบ",
+    "share": "แชร์",
+    "copy": "คัดลอก",
+    "paste": "วาง",
+    "clear": "ล้าง",
+    "search": "ค้นหา",
+    "next": "ถัดไป",
+    "skip": "ข้าม"
+  },
+  "onboarding": {
+    "title1": "การแปลข้อความและเสียง",
+    "description1": "แปลภาษาใดก็ได้ทันทีโดยใช้ข้อความหรือเสียง",
+    "getStarted": "เริ่มต้น"
+  },
+  "auth": {
+    "welcomeBack": "ยินดีต้อนรับกลับ",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "signIn": "เข้าสู่ระบบ"
+  },
+  "home": {
+    "title": "EasyTranslate AI",
+    "voice": "เสียง",
+    "camera": "กล้อง",
+    "conversation": "บทสนทนา",
+    "subtitle": "คำบรรยาย"
+  }
+}
